@@ -4,4 +4,4 @@ Esse projeto recria o jogo de sobrevivência 3D desenvolvido na Unity durante o 
 ![Game Splash Art](https://github.com/user-attachments/assets/05a26d4f-7219-4a05-9157-60425e42fb39)
 
 ## Sumário
-1. [GDD](../GDD)
+1. [GDD](./GDD)
