@@ -58,6 +58,13 @@ Personagem chibi que pode se movimentar, atirar e saltar. O player pode pegar po
   </tr>
 </table>
 
+**Movimentação:**
+
+Move-se para frente, para trás, para a esquerda e para a direita, podendo combinar os eixos para se movimentar na diagonal.
+
+**Ataque**:
+
+Dispara na direção em que está olhando.
 
 ### Inimigos
 
@@ -75,7 +82,17 @@ Coelho de pelúcia que pode se movimentar e atacar o player. Spawna a cada (10 a
 | velocidade de movimento    | 1     |
 | experiência (xp) concedida | 10    |
 
-**Habilidade Passiva**: Ao morrer pode droppar powerups aleatoriamente (chance de 15%, aumentado para 50% após 8 morrerem sem droppar nada e 100% após 10)
+**Habilidade Passiva**: 
+
+Ao morrer pode droppar powerups aleatoriamente (chance de 15%, aumentado para 50% após 8 morrerem sem droppar nada e 100% após 10)
+
+**Movimentação**:
+
+Persegue o jogador utilizando NavMesh.
+
+**Ataque**:
+
+Dá uma cabeçada no jogador, causando dano.
 
 
 #### ZomBear
@@ -92,7 +109,29 @@ Urso de pelúcia que pode se movimentar e explodir ao chegar perto do player. Sp
 | velocidade de movimento    | 1.5   |
 | experiência (xp) concedida | 15    |
 
-**Habilidade Passiva**: Nenhuma
+**Habilidade Passiva**: 
+
+Nenhuma
+
+**Movimentação**:
+
+Persegue o jogador utilizando NavMesh.
+
+**Ataque**:
+
+Após 1 segundo com o jogador dentro do alcance, abraça-o e o prende, iniciando um duelo representado por uma barra na interface.
+
+O jogador deve pressionar repetidamente o botão de interação para mover a barra para a direita e se libertar.
+
+Se a barra chegar à esquerda, o Zombear explode, causando dano ao jogador.
+
+Se chegar à direita, o jogador se liberta e salta para trás.
+
+**Regras adicionais**
+
+Se vários Zombears tentarem abraçar o jogador, cada um adicional só começa a contar seu tempo de ataque após a explosão do Zombear atual.
+
+Ao se libertar, o jogador escapa de todos os Zombears que tentam prendê-lo.
 
 #### Hellephant
 Elefante gigante de pelúcia que pode se movimentar e atacar o player soltando bolas de fogo. Spawna a cada (30 a 15 segundos com base no nível)
@@ -108,7 +147,19 @@ Elefante gigante de pelúcia que pode se movimentar e atacar o player soltando b
 | velocidade de movimento    | 0.75  |
 | experiência (xp) concedida | 50    |
 
-**Habilidade Passiva**: Ao morrer SEMPRE droppa powerups com quantidade variada e aleatoria (entre 3 e 8)
+**Habilidade Passiva**: 
+
+Ao morrer SEMPRE droppa powerups com quantidade variada e aleatoria (entre 3 e 8)
+
+**Movimentação**:
+
+Persegue o jogador utilizando NavMesh.
+
+**Ataque**:
+
+Ao entrar no alcance do ataque, dispara bolas de fogo que seguem em linha reta até colidirem com um objeto ou com o jogador.
+
+Ao atingir o jogador, a bola de fogo causa dano.
 
 ## Powerups
 
