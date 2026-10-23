@@ -4,11 +4,11 @@ Jogo de sobrevivência onde o player está em um pesadelo. Seus brinquedos ganha
 ## Personagens
 
 ### Player
-<img width="280" height="292" alt="image" src="https://github.com/user-attachments/assets/87518ba2-dba6-4e25-8cc5-e4c5c17ec64f" />
-
 Personagem chibi que pode se movimentar, atirar e saltar. O player pode pegar powerups para melhorar suas estatísticas.
 
-|       estatística      | valor |
+<img width="280" height="292" alt="image" src="https://github.com/user-attachments/assets/87518ba2-dba6-4e25-8cc5-e4c5c17ec64f" />
+
+|       Estatística      | Valor |
 |------------------------|-------|
 | vida                   | 100   |
 | dano                   | 25    |
@@ -18,38 +18,60 @@ Personagem chibi que pode se movimentar, atirar e saltar. O player pode pegar po
 | nível inicial          | 1     |
 | nível máximo           | 10    |
 
-**experiências por nível**
-| nível | xp   |
-|-------|------|
-| 1     | 100  |
-| 2     | 200  |
-| 3     | 300  |
-| 4     | 400  |
-| 5     | 500  |
-| 6     | 600  |
-| 7     | 700  |
-| 8     | 800  |
-| 9     | 900  |
-| 10    | 1000 |
-
-
-| nível |  1   |  2   |  3   |  4   |  5   |  6   |  7   |  8   |  9   |  10  |
-| xp    |  100 |  200 |  300 |  400 |  500 |  600 |  700 |  800 |  900 | 1000 |
-
+**Experiências por Nível**
 <table>
-<tr>
-<th></th>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
+  <tr>
+    <th>Nível</th>
+    <td>1</td>
+    <td>2</td>
+    <td>3</td>
+    <td>4</td>
+    <td>5</td>
+    <td>6</td>
+    <td>7</td>
+    <td>8</td>
+    <td>9</td>
+    <td>10</td>
+  </tr>
+  <tr>
+    <th>XP</th>
+    <td>100</td>
+    <td>200</td>
+    <td>300</td>
+    <td>400</td>
+    <td>500</td>
+    <td>600</td>
+    <td>700</td>
+    <td>800</td>
+    <td>900</td>
+    <td>1000</td>
+  </tr>
 </table>
 
-### ZomBear
-<img width="247" height="285" alt="image" src="https://github.com/user-attachments/assets/7ff20820-0590-45f7-923b-d66492fca516" />
 
-Urso de pelúcia que pode se movimentar e explodir ao chegar perto do player
+### Inimigos
+
+#### ZomBunny
+Coelho de pelúcia que pode se movimentar e atacar o player. Spawna a cada (10 a 3 segundos com base no nível do player) a partir do nível 1
+
+<img width="269" height="294" alt="image" src="https://github.com/user-attachments/assets/8a22ebd9-4b35-405a-86d4-ed81dcdb907b" />
+
+|         estatística        | valor |
+|----------------------------|-------|
+| vida                       | 100   |
+| dano                       | 10    |
+| range                      | 5     |
+| velocidade de ataque       | 0.5   |
+| velocidade de movimento    | 1     |
+| experiência (xp) concedida | 10    |
+
+**Habilidade Passiva**: Ao morrer pode droppar powerups aleatoriamente (chance de 15%, aumentado para 50% após 8 morrerem sem droppar nada e 100% após 10)
+
+
+#### ZomBear
+Urso de pelúcia que pode se movimentar e explodir ao chegar perto do player. Spawna a cada (15 a 8 segundos com base no nível do player) a partir do nível 2.
+
+<img width="247" height="285" alt="image" src="https://github.com/user-attachments/assets/7ff20820-0590-45f7-923b-d66492fca516" />
 
 |         estatística        | valor |
 |----------------------------|-------|
@@ -60,32 +82,23 @@ Urso de pelúcia que pode se movimentar e explodir ao chegar perto do player
 | velocidade de movimento    | 1.5   |
 | experiência (xp) concedida | 15    |
 
-Spawna a cada (10 a 3 segundos com base no nível do player) a partir do nível 2
+**Habilidade Passiva**: Nenhuma
 
-### ZomBunny
-<img width="269" height="294" alt="image" src="https://github.com/user-attachments/assets/8a22ebd9-4b35-405a-86d4-ed81dcdb907b" />
+#### Hellephant
+Elefante gigante de pelúcia que pode se movimentar e atacar o player soltando bolas de fogo. Spawna a cada (30 a 15 segundos com base no nível)
 
-Coelho de pelúcia que pode se movimentar e atacar o player
-Tem 100 de vida
-Tem 10 de dano
-Tem 5 de raio de ataque
-Tem uma velocidade de ataque de 0.5 (1 ataque a cada 2 segundos)
-Tem velocidade de movimento de 1x
-Ao morrer pode droppar powerups aleatoriamente (chance de 15%, aumentado para 50% após 8 morrerem sem droppar nada e 100% após 10)
-Spawna a cada (15 a 8 segundos com base no nível do player) a partir do nível 1
-
-### Hellephant
 <img width="350" height="376" alt="image" src="https://github.com/user-attachments/assets/5f172dea-7fdd-412b-9180-c03b6fb0c162" />
 
-Elefante gigante de pelúcia que pode se movimentar e atacar o player soltando bolas de fogo
-Tem 500 de vida
-Tem 10 de dano
-Tem 50 de raio de ataque
-Tem uma velocidade de ataque de 3 (3 ataques por segundo)
-Tem velocidade de movimento de 0.75x
-Ao morrer sempre droppa powerups mas a quantidade varia aleatoriamente (entre 3 e 8)
-Spawna a cada (30 a 15 segundos com base no nível)
+|         estatística        | valor |
+|----------------------------|-------|
+| vida                       | 500   |
+| dano (em área)             | 10    |
+| range                      | 50    |
+| velocidade de ataque       | 3     |
+| velocidade de movimento    | 0.75  |
+| experiência (xp) concedida | 50    |
 
+**Habilidade Passiva**: Ao morrer SEMPRE droppa powerups com quantidade variada e aleatoria (entre 3 e 8)
 
 ## Powerups
 
