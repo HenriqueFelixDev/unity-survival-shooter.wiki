@@ -1,6 +1,16 @@
 ## Visão Geral
 Jogo de sobrevivência onde o player está em um pesadelo. Seus brinquedos ganham vida e começam a perseguí-lo.
 
+## Sumário
+- [Personagens](#Personagens)
+  - [Player](#Player)
+  - [Inimigos](#Inimigos)
+    - [ZomBunny](#ZomBunny)
+    - [ZomBear](#ZomBear)
+    - [Hellephant](#Hellephant)
+  - [Powerups](#Powerups)
+  - [Câmera](#Câmera)
+
 ## Personagens
 
 ### Player
