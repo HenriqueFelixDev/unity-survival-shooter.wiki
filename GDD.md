@@ -123,13 +123,11 @@ Após 1 segundo com o jogador dentro do alcance, abraça-o e o prende, iniciando
 
 O jogador deve pressionar repetidamente o botão de interação para mover a barra para a direita e se libertar.
 
-Se a barra chegar à esquerda, o Zombear explode, causando dano ao jogador.
+A quantidade de movimento que a barra faz para a direita é proporcional ao valor do dano do player (100%) e para esquerda é proporcional ao dano de todos os Zombears que estão abraçando o player (20% do dano de cada Zombear acumulado a até 10 Zombears).
+
+Se a barra chegar totalmente à esquerda (valor 0), todos os Zombears abraçando-o explodem, causando dano ao jogador (dano acumulado de todos).
 
 Se chegar à direita, o jogador se liberta e salta para trás.
-
-**Regras adicionais**
-
-Se vários Zombears tentarem abraçar o jogador, cada um adicional só começa a contar seu tempo de ataque após a explosão do Zombear atual.
 
 Ao se libertar, o jogador escapa de todos os Zombears que tentam prendê-lo.
 
