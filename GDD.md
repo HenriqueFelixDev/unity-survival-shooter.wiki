@@ -132,7 +132,7 @@ Se chegar à direita, o jogador se liberta e salta para trás.
 Ao se libertar, o jogador escapa de todos os Zombears que tentam prendê-lo.
 
 #### Hellephant
-Elefante gigante de pelúcia que pode se movimentar e atacar o player soltando bolas de fogo. Spawna a cada (30 a 15 segundos com base no nível)
+Elefante gigante de pelúcia que pode se movimentar e atacar o player soltando bolas de fogo. Spawna a cada (30 a 15 segundos com base no nível) a partir do nível 3.
 
 <img width="350" height="376" alt="image" src="https://github.com/user-attachments/assets/5f172dea-7fdd-412b-9180-c03b6fb0c162" />
 
