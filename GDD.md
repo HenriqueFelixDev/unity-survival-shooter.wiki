@@ -163,23 +163,52 @@ Ao atingir o jogador, a bola de fogo causa dano.
 
 ### Vida
 Restaura 10 de vida
-**Duração**: uso instantâneo
+
+<table>
+  <tr>
+    <th>Duração</th>
+    <td>uso instantâneo</td>
+  </tr>
+</table>
 
 ### Dano
-Aumenta o dano de ataque em 20% (acumula até 5 vezes)
-Cada acúmulo tem o próprio contador de tempo individual
-**Duração**: 10s
+Aumenta o dano de ataque em 20% (acumula até 5 vezes). Cada acúmulo tem o próprio contador de tempo individual
+
+<table>
+  <tr>
+    <th>Duração</th>
+    <td>10s</td>
+  </tr>
+</table>
 
 ### Velocidade de ataque
 Aumenta a velocidade de ataque em 0.25 (acumula infinitamente)
 Cada acúmulo tem o próprio contador de tempo individual
-**Duração**: 10s
+
+<table>
+  <tr>
+    <th>Duração</th>
+    <td>10s</td>
+  </tr>
+</table>
 
 ### Dash
 Avança para frente por 20 unidades, causando dano a todos os inimigos que tocar
-**Tempo de recarga**: 5s
-**Quantidade**: 3
-**Dano**: 50
+
+<table>
+  <tr>
+    <th>Tempo de recarga</th>
+    <td>5s</td>
+  </tr>
+  <tr>
+    <th>Quantidade</th>
+    <td>3</td>
+  </tr>
+  <tr>
+    <th>Dano</th>
+    <td>50</td>
+  </tr>
+</table>
 
 
 ## Câmera
