@@ -178,6 +178,10 @@ Ao atingir o jogador, a bola de fogo causa dano.
 
 ## Powerups
 
+Aumentam alguma estatística do usuário ou dão a ele alguma habilidade especial. 
+
+_Obs: Modificadores de estatística aditivos têm precedência sobre modificadores multiplicativos (exemplo: um powerup que adiciona +10 de velocidade de ataque é aplicado antes de um que adiciona 10%)_
+
 ### Vida
 Restaura 10 de vida
 
