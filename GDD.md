@@ -131,6 +131,23 @@ Se chegar à direita, o jogador se liberta e salta para trás.
 
 Ao se libertar, o jogador escapa de todos os Zombears que tentam prendê-lo.
 
+**Cáculo do duelo**
+
+```
+[property] minTime = 3s
+[property] maxTime = 6s
+
+maxForce = 100 / minTime
+minForce = 100 / maxTime
+
+n = Zombears.Count
+force = Mathf.Lerp(maxForce, minForce, Mathf.Clamp01(n / 10))
+
+playerForce = input * 2 * force
+zombearsForce = force
+r = (playerForce - zombearsForce) * deltaTime
+```
+
 #### Hellephant
 Elefante gigante de pelúcia que pode se movimentar e atacar o player soltando bolas de fogo. Spawna a cada (30 a 15 segundos com base no nível) a partir do nível 3.
 
