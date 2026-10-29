@@ -73,14 +73,17 @@ Coelho de pelúcia que pode se movimentar e atacar o player. Spawna a cada (10 a
 
 <img width="269" height="294" alt="image" src="https://github.com/user-attachments/assets/8a22ebd9-4b35-405a-86d4-ed81dcdb907b" />
 
-|         estatística        | valor |
-|----------------------------|-------|
-| vida                       | 100   |
-| dano                       | 10    |
-| range                      | 5     |
-| velocidade de ataque       | 0.5   |
-| velocidade de movimento    | 1     |
-| experiência (xp) concedida | 10    |
+|           estatística         | valor |
+|-------------------------------|-------|
+| vida                          | 100   |
+| dano                          | 10    |
+| velocidade de ataque          | 0.5   |
+| range                         | 5     |
+| velocidade de movimento       | 1     |
+| Nível do player para spawn    | 1     |
+| experiência (xp) concedida    | 10    |
+| Intervalo mínimo entre spawns | 3     |
+| Intervalo máximo entre spawns | 10    |
 
 **Habilidade Passiva**: 
 
@@ -100,14 +103,17 @@ Urso de pelúcia que pode se movimentar e explodir ao chegar perto do player. Sp
 
 <img width="247" height="285" alt="image" src="https://github.com/user-attachments/assets/7ff20820-0590-45f7-923b-d66492fca516" />
 
-|         estatística        | valor |
-|----------------------------|-------|
-| vida                       | 100   |
-| dano (em área)             | 25    |
-| range                      | 20    |
-| velocidade de ataque       | 0.1   |
-| velocidade de movimento    | 1.5   |
-| experiência (xp) concedida | 15    |
+|           estatística         | valor |
+|-------------------------------|-------|
+| vida                          | 100   |
+| dano (em área)                | 25    |
+| velocidade de ataque          | 1     |
+| range                         | 20    |
+| velocidade de movimento       | 1.5   |
+| Nível do player para spawn    | 2     |
+| experiência (xp) concedida    | 15    |
+| Intervalo mínimo entre spawns | 8     |
+| Intervalo máximo entre spawns | 15    |
 
 **Habilidade Passiva**: 
 
@@ -153,14 +159,17 @@ Elefante gigante de pelúcia que pode se movimentar e atacar o player soltando b
 
 <img width="350" height="376" alt="image" src="https://github.com/user-attachments/assets/5f172dea-7fdd-412b-9180-c03b6fb0c162" />
 
-|         estatística        | valor |
-|----------------------------|-------|
-| vida                       | 500   |
-| dano (em área)             | 10    |
-| range                      | 50    |
-| velocidade de ataque       | 3     |
-| velocidade de movimento    | 0.75  |
-| experiência (xp) concedida | 50    |
+|           estatística         | valor |
+|-------------------------------|-------|
+| vida                          | 500   |
+| dano (em área)                | 10    |
+| velocidade de ataque          | 3     |
+| range                         | 50    |
+| velocidade de movimento       | 0.75  |
+| Nível do player para spawn    | 3     |
+| experiência (xp) concedida    | 50    |
+| Intervalo mínimo entre spawns | 15    |
+| Intervalo máximo entre spawns | 30    |
 
 **Habilidade Passiva**: 
 
